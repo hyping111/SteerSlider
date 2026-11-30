@@ -273,11 +273,8 @@ const grid = document.getElementById("sweeps");
 for (const [f, concept, who, c] of SWEEPS) {
   const el = document.createElement("article");
   el.className = "sweep"; el.style.setProperty("--c", c);
-  el.innerHTML = `<div class="sweep-head"><h3 class="concept"></h3><span class="who"></span></div>
-    <video src="videos/${f}.mp4" autoplay muted loop playsinline preload="metadata"></video>`;
-  el.querySelector(".concept").textContent = "“" + concept + "”";
-  el.querySelector(".who").textContent = who;
-  el.querySelector("video").setAttribute("aria-label", concept + " on " + who);
+  el.innerHTML = `<video src="videos/${f}.mp4" autoplay muted loop playsinline preload="metadata"></video>`;
+  el.querySelector("video").setAttribute("aria-label", concept + ": a sweep of increasing strength");
   grid.appendChild(el);
 }
 
