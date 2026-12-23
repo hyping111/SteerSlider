@@ -240,7 +240,7 @@ figcaption b { color: var(--ink); }
       <pre id="bibtex">@article{steerslider2026,
   title   = {SteerSlider: Continuous Appearance Editing of 3D Assets},
   author  = {Han, Yiping and Rigo, Andrea and Wu, Tao and Sulun, Serkan and Butt, Muhammad Atif and Stornaiuolo, Luca and van de Weijer, Joost and Gomez-Villa, Alexandra},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.01602},
   year    = {2026}
 }</pre>
     </div>
@@ -249,7 +249,7 @@ figcaption b { color: var(--ink); }
 
 <script>
 // fill these in once the paper and code are public
-const LINKS = { arxiv: "", code: "" };
+const LINKS = { arxiv: "https://arxiv.org/abs/2612.01602", code: "" };
 for (const [k, url] of Object.entries(LINKS)) {
   const a = document.getElementById("link-" + k);
   if (url) a.href = url; else { a.classList.add("soon"); a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); a.lastChild.textContent += " (soon)"; }
